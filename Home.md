@@ -17,19 +17,19 @@ To name a function, use a description of the return value A function returns a v
 
 To name a procedure, use a strong verb followed by an object 
 
-Small ! ! !
-Lines should be less than 120 characters long.
-Functions should hardly ever be 20 lines long. 
-Do One Thing 
-One Level of Abstraction per Function 
-Reading Code from Top to Bottom: The Stepdown Rule
-Arguments
-The ideal number of arguments for a function is zero. 
-Next to ideal comes one.
-Followed closely by two. 
-Three arguments should be avoided where possible. 
-More than three shouldn’t be used. 
-Flag Arguments – Ugly and dirty !
+Small ! ! ! <br/>
+Lines should be less than 120 characters long. <br/>
+Functions should hardly ever be 20 lines long. <br/>
+Do One Thing <br/>
+One Level of Abstraction per Function <br/>
+Reading Code from Top to Bottom: The Stepdown Rule <br/>
+Arguments: <br/>
+The ideal number of arguments for a function is zero. <br/>
+Next to ideal comes one. <br/>
+Followed closely by two. <br/>
+Three arguments should be avoided where possible. <br/>
+More than three shouldn’t be used. <br/>
+Flag Arguments – Ugly and dirty ! <br/>
 
 How long:
 The theoretical best maximum length is often described as one screen or one or two pages of program listing, approximately 50 to 150 lines.
@@ -58,9 +58,9 @@ The number of linearly independent paths within a method.
 | 10+ | Break part of the function into a second function and call it from the first function.|
 
 How to measure it: <br/>
-Start with 1 for the straight path through the function. <br/>
-Add 1 for each of the following keywords, or their equivalents: if, while, for, and (&&), or (||) <br/>
-Add 1 for each case in a case statement.
+Start with **1** for the straight path through the function. <br/>
+Add **1** for each of the following keywords, or their equivalents: **if**, **while**, **for**, **and** (&&), **or** (||) <br/>
+Add **1** for each **case** in a case statement.
 
 
 # Varaibles
