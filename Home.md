@@ -8,6 +8,31 @@ increment/decrement insert/delete lock/unlock
 min/max next/previous old/new
 open/close show/hide source/target start/stop up/down
 
+Describe everything the routine does
+
+Avoid meaningless, vague, or wishy-washy verbs
+
+Make names of routines as long as necessary Research shows that the optimum average length for a variable name is 9 to 15 characters
+
+To name a function, use a description of the return value A function returns a value, and the function should be named for the value it returns. For example, cos(), customerId.Next(), printer.IsReady(), and pen.CurrentColor() are all good function names that indicate precisely what the functions return.
+
+To name a procedure, use a strong verb followed by an object 
+
+Small ! ! !
+Lines should be less than 120 characters long.
+Functions should hardly ever be 20 lines long. 
+Do One Thing 
+One Level of Abstraction per Function 
+Reading Code from Top to Bottom: The Stepdown Rule
+Arguments
+The ideal number of arguments for a function is zero. 
+Next to ideal comes one.
+Followed closely by two. 
+Three arguments should be avoided where possible. 
+More than three shouldn’t be used. 
+Flag Arguments – Ugly and dirty !
+
+
 
 
 # Examples of Good and Bad Variable Names
