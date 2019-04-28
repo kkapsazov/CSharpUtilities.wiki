@@ -17,7 +17,7 @@
 | ------------- |-------------| -----|
 | numberOfPeopleOnTheUsOlympicTeam, numberOfSeatsInTheStadium, maximumNumberOfPointsInModernOlympics | n, np, ntm, n, ns, nsisd, m, mp, max, points|numTeamMembers, teamMemberCount, numSeatsInStadium, seatCount, teamPointsMax, pointsRecord |
 
-* Variable names should be **directly proportional** to the size of its scope.
+* The lenght of variable names should be **directly proportional** to the size of its scope.
 
 ### Boolean variables
 * Give boolean variables names that imply **true** or **false**. <br/>
@@ -32,7 +32,7 @@ Negative names like _notFound_, _notDone_, and _notSuccessful_ are difficult to 
 Make the names of functions **as long as necessary**. Overall, the emphasis when creating a function name should be to make the name **as clear as possible**, which means you should make its name as long or short as needed to make it understandable. <br/>
 * The name must describe **everything** the function does. <br/>
 * Avoid meaningless, vague, or wishy-washy verbs. <br/>
-* Function names should be **inversely proportional** to the size of thier scope.
+* The lenght of function names should be **inversely proportional** to the size of thier scope.
 
 ### Formatting
 * Lines of a function should be less than **120** characters long. <br/>
@@ -45,9 +45,11 @@ Make the names of functions **as long as necessary**. Overall, the emphasis when
 Next to ideal comes **one**. <br/>
 Followed closely by **two**. <br/>
 **Three** arguments should be avoided where possible. <br/>
-For more than **three** you must use a class/object.
-* Don't use **flag arguments**.
-* If several functions use similar arguments, put the similar arguments in a consistent order.
+For **more than three** you must use a class/object.
+* Don't use **boolean arguments**. <br/>
+Boolean arguments loudly declare that the function does **more** than one thing.
+* If several functions use similar arguments, put the similar arguments in a consistent order. <br/>
+The order of function parameters can be a mnemonic, and inconsistent order can make parameters hard to remember.
 
 ### Cyclomatic complexity
 The number of linearly independent paths within a function.
@@ -78,8 +80,6 @@ Use opposites precisely. Using naming conventions for opposites helps consistenc
 |open / close | show / hide | source / target | start / stop |
 |up / down | source / destination | | |
 
-
-
 # Classes/Objects
 Classes must have [**High Cohesion**](https://en.wikipedia.org/wiki/Cohesion_(computer_science)). See ["Broken window theory"](https://en.wikipedia.org/wiki/Broken_windows_theory) <br/>
 Classes must have [**Low Coupling**](https://en.wikipedia.org/wiki/Coupling_(computer_programming)). See ["Spaghetti code"](https://en.wikipedia.org/wiki/Spaghetti_code)
@@ -88,7 +88,7 @@ Classes must have [**Low Coupling**](https://en.wikipedia.org/wiki/Coupling_(com
 * Classes should have **noun** or **noun phrase** names like _Customer_, _WikiPage_, _Account_, and _AddressParser_. <br/>
 **Avoid** usage of words like _Manager_, _Processor_, _Data_, or _Info_. <br/>
 * Use computer science terms, algorithm names, pattern names, math terms like _ShapeFactory_, _JobQueue_, and _HttpClient_. <br/>
-* Class names length should be **inversely proportional** to the size of thier scope.
+* The lenght of class names should be **inversely proportional** to the size of thier scope.
 
 ### Formatting
 * One class should typically be **200** lines long, with an upper limit of **500** lines.
