@@ -32,10 +32,20 @@ Three arguments should be avoided where possible.
 More than three shouldn’t be used. 
 Flag Arguments – Ugly and dirty !
 
+How long:
+
+The theoretical best maximum length is often described as one screen or one or two pages of program listing, approximately 50 to 150 lines.
+
+Parameters:
+If several routines use similar parameters, put the similar parameters in a consistent order
+
+Limit the number of a routine’s parameters to about 7. Over that use object.
 
 
+# Varaibles
+Programs with names averaging 8 to 20 characters were almost as easy to debug
 
-# Examples of Good and Bad Variable Names
+## Examples of Good and Bad Variable Names
 
 | Purpose of Variable | Good Names, Bad Names| Good Descriptors, Poor Descriptors |
 | ------------- |-------------| -----|
@@ -44,6 +54,10 @@ Flag Arguments – Ugly and dirty !
 |Current date | currentDate, todaysDate | cd, current, c, x, x1, x2, date |
 |Lines per page | linesPerPage | lpp, lines, l, x, x1, x2 |
 
+## Lenght
+|Variable Names That Are Too Long | Too Short | Just Right |
+| ------------- |-------------| -----|
+| numberOfPeopleOnTheUsOlympicTeam numberOfSeatsInTheStadium maximumNumberOfPointsInModernOlympics | n, np, ntm, n, ns, nsisd, m, mp, max, points|numTeamMembers, teamMemberCount, numSeatsInStadium, seatCount teamPointsMax, pointsRecord |
 
 # Capitalization Rules for Identifiers
 
