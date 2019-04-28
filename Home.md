@@ -1,21 +1,22 @@
 Welcome to the CSharpUtilities wiki!
 
-# Methods
-Use opposites precisely Using naming conventions for opposites helps consistency, which helps readability. Opposite-pairs like first/last are commonly understood. Opposite-pairs like FileOpen() and _lclose() are not symmetrical and are confusing. Here are some common opposites:
-add/remove begin/end create/destroy first/last get/put get/set
-increment/decrement insert/delete lock/unlock
-min/max next/previous old/new
-open/close show/hide source/target start/stop up/down
+# Functions/Methods/Routines
+Use opposites precisely. Using naming conventions for opposites helps consistency, which helps readability. Opposite-pairs like first/last are commonly understood. Opposite-pairs like FileOpen() and _lclose() are not symmetrical and are confusing. Here are some common opposites:
 
-Describe everything the routine does
+| | | | |
+|----|----|----|----|
+|add / remove | begin / end | create / destroy | first / last |
+|get / put | increment / decrement | insert / delete | lock / unlock |
+|get / set | min / max | next / previous | old / new |
+|open / close | show / hide | source / target | start / stop |
+|up / down | source / destination | | |
 
-Avoid meaningless, vague, or wishy-washy verbs
+Describe everything the function does.
 
-Make names of routines as long as necessary Research shows that the optimum average length for a variable name is 9 to 15 characters
+Avoid meaningless, vague, or wishy-washy verbs.
 
-To name a function, use a description of the return value A function returns a value, and the function should be named for the value it returns. For example, cos(), customerId.Next(), printer.IsReady(), and pen.CurrentColor() are all good function names that indicate precisely what the functions return.
-
-To name a procedure, use a strong verb followed by an object 
+Make names of methods as long as necessary.
+Overall, the emphasis when creating a function name should be to make the name as clear as possible, which means you should make its name as long or short as needed to make it understandable.
 
 Small ! ! ! <br/>
 Lines should be less than 120 characters long. <br/>
@@ -23,7 +24,8 @@ Functions should hardly ever be 20 lines long. <br/>
 Do One Thing <br/>
 One Level of Abstraction per Function <br/>
 Reading Code from Top to Bottom: The Stepdown Rule <br/>
-Arguments: <br/>
+
+### Function arguments
 The ideal number of arguments for a function is zero. <br/>
 Next to ideal comes one. <br/>
 Followed closely by two. <br/>
@@ -35,20 +37,20 @@ How long:
 The theoretical best maximum length is often described as one screen or one or two pages of program listing, approximately 50 to 150 lines.
 
 Parameters:
-If several routines use similar parameters, put the similar parameters in a consistent order
+If several methods use similar parameters, put the similar parameters in a consistent order.
 
-Limit the number of a routine’s parameters to about 7. Over that use object.
+Limit the number of a methods’s parameters to about **7**. Over that number you must use an object.
 
 Methods should have verb or verb phrase names like PostPayment, DeletePage, or Save. 
 
 
 The length of a name should correspond to the size of its scope. 
-For variable names it is directly proportional
-For method and class names it is inversely proportional
+* For variable names it is directly proportional
+* For method and class names it is inversely proportional
 
 
 
-## Cyclomatic complexity
+### Cyclomatic complexity
 The number of linearly independent paths within a method.
 
 | Number of paths | Description |
@@ -64,16 +66,16 @@ Add **1** for each **case** in a case statement.
 
 
 # Varaibles
-Programs with names averaging 8 to 20 characters were almost as easy to debug
+Programs with variable names averaging **8** to **20** characters are easiest to debug.
+Use intention-revealing names.
 
-## Lenght
+### Lenght
 |Variable Names That Are Too Long | Too Short | Just Right |
 | ------------- |-------------| -----|
 | numberOfPeopleOnTheUsOlympicTeam numberOfSeatsInTheStadium maximumNumberOfPointsInModernOlympics | n, np, ntm, n, ns, nsisd, m, mp, max, points|numTeamMembers, teamMemberCount, numSeatsInStadium, seatCount teamPointsMax, pointsRecord |
 
-Use intention-revealing names.
-## Examples of Good and Bad Variable Names
 
+### Examples of Good and Bad Variable Names
 | Purpose of Variable | Good Names, Bad Names| Good Descriptors, Poor Descriptors |
 | ------------- |-------------| -----|
 |Running total of checks written to date |runningTotal, checkTotal | written, ct, checks, CHKTTL, x, x1, x2 |
