@@ -81,8 +81,8 @@ Use opposites precisely. Using naming conventions for opposites helps consistenc
 
 
 # Classes/Objects
-They must have [**High Cohesion**](https://en.wikipedia.org/wiki/Cohesion_(computer_science)). See ["Broken window theory"](https://en.wikipedia.org/wiki/Broken_windows_theory) <br/>
-They must have [**Low Coupling**](https://en.wikipedia.org/wiki/Coupling_(computer_programming)). See ["Spaghetti code"](https://en.wikipedia.org/wiki/Spaghetti_code)
+Classes must have [**High Cohesion**](https://en.wikipedia.org/wiki/Cohesion_(computer_science)). See ["Broken window theory"](https://en.wikipedia.org/wiki/Broken_windows_theory) <br/>
+Classes must have [**Low Coupling**](https://en.wikipedia.org/wiki/Coupling_(computer_programming)). See ["Spaghetti code"](https://en.wikipedia.org/wiki/Spaghetti_code)
 
 ### Naming
 * Classes should have **noun** or **noun phrase** names like _Customer_, _WikiPage_, _Account_, and _AddressParser_. <br/>
@@ -93,7 +93,9 @@ They must have [**Low Coupling**](https://en.wikipedia.org/wiki/Coupling_(comput
 ### Formatting
 * One class should typically be **200** lines long, with an upper limit of **500** lines.
 
-# Capitalization Rules for Identifiers
+# C#
+
+### Capitalization Rules for Identifiers
 
 | Identifier | Casing | Example |
 | ------------- |-------------| -----|
@@ -107,10 +109,10 @@ They must have [**Low Coupling**](https://en.wikipedia.org/wiki/Coupling_(comput
 | Enum value | Pascal | public enum FileMode <br/> { <br/> &nbsp;&nbsp;&nbsp;&nbsp; **Append**, <br/> &nbsp;&nbsp;&nbsp;&nbsp; ... <br/> } |
 | Parameter | Camel | public class Convert <br/> { <br/> &nbsp;&nbsp;&nbsp;&nbsp; public static int ToInt32(string **value**); <br/> } |
 
-Interface names start with a capital **I**. <br/>
-Attribute types end with the word **Attribute**. <br/>
-Enum types use a singular noun for non-flags, and a plural noun for flags. <br/>
-Identifiers should not contain two consecutive _ characters. Those names are reserved for compiler generated identifiers.
+**Interface** names start with a capital **I** like _IEnumerable_, _IList_, _IIndex_. <br/>
+**Attribute** types end with the word **Attribute** like _SerializableAttribute_, _AuthorAttribute_, _VersionAttribute_. <br/>
+**Enum** types use a **singular** noun for non-flags, and a **plural** noun for flags. <br/>
+**Identifiers** should not contain two consecutive _ characters. Those names are reserved for compiler generated identifiers.
 
 Sources: <br/>
 Robert C. Martin - Clean Code <br/>
