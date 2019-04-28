@@ -17,7 +17,7 @@
 | ------------- |-------------| -----|
 | numberOfPeopleOnTheUsOlympicTeam, numberOfSeatsInTheStadium, maximumNumberOfPointsInModernOlympics | n, np, ntm, n, ns, nsisd, m, mp, max, points|numTeamMembers, teamMemberCount, numSeatsInStadium, seatCount, teamPointsMax, pointsRecord |
 
-* The lenght of variable names should be **directly proportional** to the size of its scope.
+* The lenght of variable name should be **directly proportional** to the size of its scope.
 
 ### Boolean variables
 * Give boolean variables names that imply **true** or **false**. <br/>
@@ -32,7 +32,7 @@ Negative names like _notFound_, _notDone_, and _notSuccessful_ are difficult to 
 Make the names of functions **as long as necessary**. Overall, the emphasis when creating a function name should be to make the name **as clear as possible**, which means you should make its name as long or short as needed to make it understandable. <br/>
 * The name must describe **everything** the function does. <br/>
 * Avoid meaningless, vague, or wishy-washy verbs. <br/>
-* The lenght of function names should be **inversely proportional** to the size of thier scope.
+* The lenght of function name should be **inversely proportional** to the size of its scope.
 
 ### Formatting
 * Lines of a function should be less than **120** characters long. <br/>
@@ -88,7 +88,7 @@ Classes must have [**Low Coupling**](https://en.wikipedia.org/wiki/Coupling_(com
 * Classes should have **noun** or **noun phrase** names like _Customer_, _WikiPage_, _Account_, and _AddressParser_. <br/>
 **Avoid** usage of words like _Manager_, _Processor_, _Data_, or _Info_. <br/>
 * Use computer science terms, algorithm names, pattern names, math terms like _ShapeFactory_, _JobQueue_, and _HttpClient_. <br/>
-* The lenght of class names should be **inversely proportional** to the size of thier scope.
+* The lenght of class name should be **inversely proportional** to the size of its scope.
 
 ### Formatting
 * One class should typically be **200** lines long, with an upper limit of **500** lines.
